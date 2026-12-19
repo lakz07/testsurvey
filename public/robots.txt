@@ -1,0 +1,3 @@
+# SPA — crawlers have nothing to index here.
+User-agent: *
+Disallow: /
